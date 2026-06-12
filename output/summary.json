@@ -1,0 +1,276 @@
+{
+  "N": 9977,
+  "zipf": {
+    "total_tokens": 932877,
+    "unique_tokens": 27646,
+    "slope": -1.4622983455799599,
+    "s_hat": 1.4622983455799599,
+    "r2": 0.978447620242226,
+    "intercept": 0.8739178647038948,
+    "t_stat": -354.16689825634114,
+    "p_value": 0.0,
+    "ci_low": 1.4597398688115966,
+    "ci_high": 1.4648568223483232
+  },
+  "top10": [
+    "BMW",
+    "Acura",
+    "Infiniti",
+    "Lexus",
+    "Cadillac",
+    "Audi",
+    "Honda",
+    "Mercedes-Benz",
+    "Toyota",
+    "Nissan"
+  ],
+  "brand_freq": [
+    {
+      "brand": "BMW",
+      "messages": 3607,
+      "pct_of_posts": 36.2
+    },
+    {
+      "brand": "Acura",
+      "messages": 2029,
+      "pct_of_posts": 20.3
+    },
+    {
+      "brand": "Infiniti",
+      "messages": 1835,
+      "pct_of_posts": 18.4
+    },
+    {
+      "brand": "Lexus",
+      "messages": 1474,
+      "pct_of_posts": 14.8
+    },
+    {
+      "brand": "Cadillac",
+      "messages": 1071,
+      "pct_of_posts": 10.7
+    },
+    {
+      "brand": "Audi",
+      "messages": 935,
+      "pct_of_posts": 9.4
+    },
+    {
+      "brand": "Honda",
+      "messages": 610,
+      "pct_of_posts": 6.1
+    },
+    {
+      "brand": "Mercedes-Benz",
+      "messages": 552,
+      "pct_of_posts": 5.5
+    },
+    {
+      "brand": "Toyota",
+      "messages": 428,
+      "pct_of_posts": 4.3
+    },
+    {
+      "brand": "Nissan",
+      "messages": 415,
+      "pct_of_posts": 4.2
+    },
+    {
+      "brand": "Volvo",
+      "messages": 375,
+      "pct_of_posts": 3.8
+    },
+    {
+      "brand": "Volkswagen",
+      "messages": 317,
+      "pct_of_posts": 3.2
+    }
+  ],
+  "top_pairs": [
+    {
+      "brand_1": "Honda",
+      "brand_2": "Toyota",
+      "lift": 6.8403669373372145
+    },
+    {
+      "brand_1": "Toyota",
+      "brand_2": "Nissan",
+      "lift": 5.448536200878279
+    },
+    {
+      "brand_1": "Honda",
+      "brand_2": "Nissan",
+      "lift": 4.887015603397195
+    },
+    {
+      "brand_1": "Audi",
+      "brand_2": "Mercedes-Benz",
+      "lift": 3.015601023017903
+    },
+    {
+      "brand_1": "Lexus",
+      "brand_2": "Toyota",
+      "lift": 2.846631329334635
+    },
+    {
+      "brand_1": "Infiniti",
+      "brand_2": "Nissan",
+      "lift": 2.5285591411969404
+    },
+    {
+      "brand_1": "Cadillac",
+      "brand_2": "Audi",
+      "lift": 2.4908002416652937
+    },
+    {
+      "brand_1": "Acura",
+      "brand_2": "Honda",
+      "lift": 2.4263563574077516
+    }
+  ],
+  "bottom_pairs": [
+    {
+      "brand_1": "Cadillac",
+      "brand_2": "Toyota",
+      "lift": 1.2188626229307922
+    },
+    {
+      "brand_1": "BMW",
+      "brand_2": "Nissan",
+      "lift": 1.1730550702950422
+    },
+    {
+      "brand_1": "Cadillac",
+      "brand_2": "Honda",
+      "lift": 1.0690024643737277
+    },
+    {
+      "brand_1": "Cadillac",
+      "brand_2": "Nissan",
+      "lift": 0.8080996253923256
+    }
+  ],
+  "mds_stress": 0.1866329504521546,
+  "attributes": [
+    {
+      "attribute": "Performance",
+      "messages": 3727,
+      "pct_of_posts": 37.4
+    },
+    {
+      "attribute": "Price/Value",
+      "messages": 2806,
+      "pct_of_posts": 28.1
+    },
+    {
+      "attribute": "Styling",
+      "messages": 1551,
+      "pct_of_posts": 15.5
+    },
+    {
+      "attribute": "Luxury",
+      "messages": 1402,
+      "pct_of_posts": 14.1
+    },
+    {
+      "attribute": "Comfort",
+      "messages": 1268,
+      "pct_of_posts": 12.7
+    },
+    {
+      "attribute": "Reliability",
+      "messages": 918,
+      "pct_of_posts": 9.2
+    },
+    {
+      "attribute": "Safety",
+      "messages": 422,
+      "pct_of_posts": 4.2
+    },
+    {
+      "attribute": "Technology",
+      "messages": 337,
+      "pct_of_posts": 3.4
+    }
+  ],
+  "attr_brand_strongest": {
+    "Performance": "Lexus",
+    "Price/Value": "BMW",
+    "Styling": "Cadillac",
+    "Luxury": "Lexus",
+    "Comfort": "Lexus"
+  },
+  "aspiration_base": 15.545755237045205,
+  "aspiration": [
+    {
+      "brand": "Audi",
+      "brand_msgs": 935,
+      "with_aspiration": 230,
+      "pct_aspirational": 24.6,
+      "aspiration_lift": 1.582
+    },
+    {
+      "brand": "Toyota",
+      "brand_msgs": 428,
+      "with_aspiration": 105,
+      "pct_aspirational": 24.5,
+      "aspiration_lift": 1.578
+    },
+    {
+      "brand": "Mercedes-Benz",
+      "brand_msgs": 552,
+      "with_aspiration": 134,
+      "pct_aspirational": 24.3,
+      "aspiration_lift": 1.562
+    },
+    {
+      "brand": "Honda",
+      "brand_msgs": 610,
+      "with_aspiration": 148,
+      "pct_aspirational": 24.3,
+      "aspiration_lift": 1.561
+    },
+    {
+      "brand": "Lexus",
+      "brand_msgs": 1474,
+      "with_aspiration": 350,
+      "pct_aspirational": 23.7,
+      "aspiration_lift": 1.527
+    },
+    {
+      "brand": "Nissan",
+      "brand_msgs": 415,
+      "with_aspiration": 92,
+      "pct_aspirational": 22.2,
+      "aspiration_lift": 1.426
+    },
+    {
+      "brand": "BMW",
+      "brand_msgs": 3607,
+      "with_aspiration": 795,
+      "pct_aspirational": 22.0,
+      "aspiration_lift": 1.418
+    },
+    {
+      "brand": "Infiniti",
+      "brand_msgs": 1835,
+      "with_aspiration": 397,
+      "pct_aspirational": 21.6,
+      "aspiration_lift": 1.392
+    },
+    {
+      "brand": "Acura",
+      "brand_msgs": 2029,
+      "with_aspiration": 418,
+      "pct_aspirational": 20.6,
+      "aspiration_lift": 1.325
+    },
+    {
+      "brand": "Cadillac",
+      "brand_msgs": 1071,
+      "with_aspiration": 219,
+      "pct_aspirational": 20.4,
+      "aspiration_lift": 1.315
+    }
+  ]
+}

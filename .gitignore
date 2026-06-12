@@ -1,0 +1,30 @@
+# Claude Code local settings (never commit)
+.claude/
+
+# Local-only portfolio mirror and excluded source files
+website/
+_local/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# Jupyter
+*-checkpoint.ipynb
+
+# R (in case of mixed tooling)
+.Rhistory
+.RData
+.Rproj.user/
+Rplots.pdf
